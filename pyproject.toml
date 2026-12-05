@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-sse-normalizer"
+version = "0.1.0"
+description = "Stateful Anthropic & OpenAI Chat Completions SSE normalizer and zero-4KB-buffering LLM compatibility proxy for AI coding agents."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Aeolus Wu", url = "https://www.aeoluswu.info" },
+]
+keywords = ["llm", "sse", "streaming", "anthropic", "openai", "tool-calls", "proxy", "coding-agents"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://www.aeoluswu.info"
+Portfolio = "https://www.aeoluswu.info/work/"
+
+[project.scripts]
+llm-sse-proxy = "llm_sse_normalizer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["llm_sse_normalizer*"]
